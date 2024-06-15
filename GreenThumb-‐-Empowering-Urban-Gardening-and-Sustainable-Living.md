@@ -1,12 +1,12 @@
 **GreenThumb- The project outlined in the document involves the development of a backend API for GreenThumb, a platform dedicated to fostering urban gardening, sustainable living, and community-driven food production. The API will serve as a central hub for individuals, communities, and organizations to collaborate, share knowledge, and access resources related to urban gardening and sustainable living practices. It will incorporate features such as community garden directories, crop planning and tracking, knowledge sharing, resource exchange, volunteer coordination, and local partnership integration. The climate emphasis is on integrating weather and data, soil and pest management resources, user privacy, and data security. The projects encourage creativity and offers flexibility in technology choices, while also requiring thorough documentation, version control, and testing.**
 ## Table of Contents 
-* [Introdcution](https://github.com/MuheebHasan/advance.wiki.git#-introdcution)
-* [Main Features](https://github.com/MuheebHasan/advance.wiki.git#main-features)
-* [Additional Features](https://github.com/MuheebHasan/advance.wiki.git#additional-features)
-* [Technologies Used](https://github.com/MuheebHasan/advance.wiki.git#technologies-used)
-* [Project Folders](https://github.com/MuheebHasan/advance.wiki.git#project-folders)
-* [API Documentation](https://github.com/MuheebHasan/advance.wiki.git#api-documentation)
-* [Getting Started](https://github.com/MuheebHasan/advance.wiki.git#getting-started)
+* [Introdcution](https://github.com/MuheebHasan/advance.wiki.git?tab=readme-ov-file#-introdcution)
+* [Main Features](https://github.com/MuheebHasan/advance.wiki.git?tab=readme-ov-file#main-features)
+* [Additional Features](https://github.com/MuheebHasan/advance.wiki.git?tab=readme-ov-file#additional-features)
+* [Technologies Used](https://github.com/MuheebHasan/advance.wiki.git?tab=readme-ov-file#technologies-used)
+* [Project Folders](https://github.com/MuheebHasan/advance.wiki.git?tab=readme-ov-file#project-folders)
+* [API Documentation](https://github.com/MuheebHasan/advance.wiki.git?tab=readme-ov-file#api-documentation)
+* [Getting Started](https://github.com/MuheebHasan/advance.wiki.git?tab=readme-ov-file#getting-started)
 
 ## Introdcution 
 
